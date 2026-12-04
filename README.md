@@ -8,21 +8,17 @@
 - 凌超
 - 孙瑶
 
-## 教材
-<!-- TOML-SECTION: title="教材" -->
+## 教材和参考书
+<!-- TOML-SECTION: title="教材和参考书" -->
 
-<!-- TOML-ITEM: id="item-教材-1" -->
+<!-- TOML-ITEM: id="item-教材和参考书-1" -->
 
-- **工程最优化设计**（李元科 / 清华大学出版社 / 第二版 / textbook）
-- **Convex Optimization**（Boyd and Vandenberghe / textbook）
-- **凸优化**（王书宁、许鋆 等译 / textbook）
+- 李元科. 工程最优化设计（第二版）. 清华大学出版社，2019.
 
-## 在线资源
-<!-- TOML-SECTION: title="在线资源" -->
+达到考试要求用这本书足矣。如果对优化有进一步要求，推荐阅读：
 
-<!-- TOML-ITEM: id="item-在线资源-1" -->
-
-- [Convex Optimization 书籍主页](https://web.stanford.edu/~boyd/cvxbook/)：Boyd and Vandenberghe 著，英文原版资源
+- [Convex Optimization – Boyd and Vandenberghe](https://web.stanford.edu/~boyd/cvxbook/)
+  - 中译：[凸优化 (王书宁、许鋆等译)](https://book.douban.com/subject/21249088/)
 
 ## 关于考试
 <!-- TOML-SECTION: title="关于考试" -->
@@ -30,5 +26,3 @@
 <!-- TOML-ITEM: id="item-关于考试-1" -->
 
 可以携带一张 A4 纸。
-
-达到考试要求用《工程最优化设计》这本书足矣。如果对优化有进一步要求，推荐阅读 Boyd 的《Convex Optimization》。
