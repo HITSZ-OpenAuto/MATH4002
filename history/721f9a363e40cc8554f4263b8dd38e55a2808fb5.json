@@ -1,0 +1,52 @@
+{
+  ".github/workflows/trigger-workflow.yml": {
+    "size": 554,
+    "time": 1794022791,
+    "hash": "bff317febf266b891363be99244887869be5c1e8"
+  },
+  "LICENSE": {
+    "size": 20844,
+    "time": 1753778322,
+    "hash": "c2396d826f0092dcbb498986e198976e8146139f"
+  },
+  "README.md": {
+    "size": 774,
+    "time": 1796391737,
+    "hash": "721f9a363e40cc8554f4263b8dd38e55a2808fb5"
+  },
+  "assignments/.gitkeep": {
+    "size": 0,
+    "time": 1753778322,
+    "hash": "c2396d826f0092dcbb498986e198976e8146139f"
+  },
+  "exams/.gitkeep": {
+    "size": 0,
+    "time": 1753778322,
+    "hash": "c2396d826f0092dcbb498986e198976e8146139f"
+  },
+  "exams/2025优化算法试题.pdf": {
+    "size": 126561,
+    "time": 1764741932,
+    "hash": "e48de69e47d1ef0791c411ff8ba5056b3e5031a7"
+  },
+  "labs/.gitkeep": {
+    "size": 0,
+    "time": 1753778322,
+    "hash": "c2396d826f0092dcbb498986e198976e8146139f"
+  },
+  "notes/.gitkeep": {
+    "size": 0,
+    "time": 1753778322,
+    "hash": "c2396d826f0092dcbb498986e198976e8146139f"
+  },
+  "readme.toml": {
+    "size": 741,
+    "time": 1796391724,
+    "hash": "fda854cf588b31880e910a3f6d461a0d36ecc76e"
+  },
+  "slides/.gitkeep": {
+    "size": 0,
+    "time": 1753778322,
+    "hash": "c2396d826f0092dcbb498986e198976e8146139f"
+  }
+}
